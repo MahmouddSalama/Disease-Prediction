@@ -1,0 +1,13 @@
+
+
+1- Read the data.
+2- Drop the unused columns.
+3- Encode the labels.
+4- Perform data preprocessing.
+5- Randomly split the data into three parts: train set, validation set, and test set.
+6- Define a dictionary of models and their corresponding parameters.
+7- Fit each model on the train set and evaluate on the validation set.
+8- Choose a feature using the correlation matrix.
+9- Extract the data corresponding to the top feature.
+10- Fit the selected model on the entire dataset.
+11- Compute the confusion matrix and classification report using the trained model on the test set.

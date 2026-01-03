@@ -1,0 +1,40 @@
+# 1. Read data
+data = read_data()
+
+# 2. Drop unused columns
+data = drop_unused_columns(data)
+
+# 3. Encode the labels
+data = encode_labels(data)
+
+# 4. Data preprocessing
+data = preprocess_data(data)
+
+# 5. Split the data into 3 parts randomly
+part1, part2, part3 = split_data_randomly(data)
+
+# 6. Define a dictionary of models and parameters
+model_params = {
+    'model1': {'param1': value1, 'param2': value2},
+    'model2': {'param1': value3, 'param2': value4},
+    ...
+}
+
+# 7. Fit the model on each part of data
+for model, params in model_params.items():
+    model.fit(part1, **params)
+    model.fit(part2, **params)
+    model.fit(part3, **params)
+
+# 8. Choose a feature by correlation matrix
+chosen_feature = choose_feature_by_correlation_matrix(data)
+
+# 9. Get the data of top feature
+top_feature_data = get_data_of_top_feature(data, chosen_feature)
+
+# 10. Fit the model on the data
+model.fit(top_feature_data)
+
+# 11. Compute the confusion matrix and classification report
+confusion_matrix = compute_confusion_matrix(model, data)
+classification_report = compute_classification_report(model, data)
